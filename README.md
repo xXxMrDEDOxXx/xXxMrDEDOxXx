@@ -18,9 +18,6 @@
 ### About me
 
 I'm a third-year robotics student at **FIBO, KMUTT** in Bangkok. I like owning a robot from start to finish: drawing the parts in SolidWorks, wiring the board, writing the firmware, and then poking at it until it behaves.
-
-I also work as a **teaching assistant** for the introductory programming and OOP courses at FIBO, where I write exam problems and the test cases that grade them.
-
 ### Right now
 
 - Working out the leg kinematics for a six-legged robot in my Physical AI class
