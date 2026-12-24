@@ -32,23 +32,11 @@ I also work as a **teaching assistant** for the introductory programming and OOP
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td valign="top">
       <h4><a href="https://github.com/puthding/medibotix">LASSO</a></h4>
       An offline kiosk that chats with patients in Thai, scores their risk, and prints a QR summary for the doctor. Built with a med student teammate.
       <br/><br/>
       <img src="https://img.shields.io/badge/Top%2021%20of%20537-KU%20MedAI%202026-1f3a5f?style=flat-square" alt="award"/>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Hexapod legs</h4>
-      Leg kinematics for a six-legged robot, plus a Python IK solver that I keep honest with round-trip tests.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-IK%20solver-3776AB?style=flat-square&logo=python&logoColor=white" alt="python"/>
-    </td>
-    <td width="33%" valign="top">
-      <h4>One-axis pick-and-place</h4>
-      Cascade PID control with a Kalman filter, running on an STM32.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/STM32-Cascade%20PID-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="stm32"/>
     </td>
   </tr>
 </table>
