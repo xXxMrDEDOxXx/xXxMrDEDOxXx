@@ -10,7 +10,7 @@
 <p align="center">
   <a href="mailto:siraphop.sittiwong@gmail.com"><img src="https://img.shields.io/badge/Email-1f3a5f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/siraphop-sittiwong-a22777443"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://codeforces.com/profile/LonelyLelone"><img src="https://img.shields.io/badge/Codeforces-Candidate%20Master-AA00AA?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://codeforces.com/profile/LonelyLelone"><img src="https://img.shields.io/badge/Codeforces-Master-FF8C00?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
 </p>
 
 ---
@@ -57,11 +57,11 @@ I'm a third-year robotics student at **FIBO, KMUTT** in Bangkok. I like owning a
 
 ### Competitive programming
 
-Candidate Master on Codeforces (peak rating **2068**), with a **5th place** finish in Round 1139 (Div. 2).
+Master on Codeforces (rating **2195**), with a **5th place** finish in Round 1139 (Div. 2).
 
 <p align="center">
   <a href="https://codeforces.com/profile/LonelyLelone">
-    <img src="https://img.shields.io/badge/LonelyLelone-2068-AA00AA?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces rating"/>
+    <img src="https://img.shields.io/badge/LonelyLelone-2195-FF8C00?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces rating"/>
   </a>
 </p>
 
